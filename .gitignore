@@ -1,0 +1,23 @@
+# Dados da aplicação
+data/*.json
+data/.gitkeep
+
+# Logs
+*.log
+
+# Cache
+.cache/
+tmp/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
